@@ -1,0 +1,58 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'helvetica neue';
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+}
+
+main{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+}
+
+@property --rotate {
+    syntax: "<angle>";
+    initial-value: 0deg;
+    inherits: false;
+}
+
+@keyframes animateBg {
+    from{
+        --rotate: 0deg;
+    }
+
+    to{
+        --rotate: 360deg;
+    }
+}
+
+.box{
+    width: 400px;
+    color: white;
+    padding-inline: 10px;
+    padding-bottom: 10px;
+    border: 6px solid rgba(0, 0, 0, 0);
+}
+
+.box img{
+    width: 100%;
+}
+
+.box:hover{
+    box-shadow: 0 0 60px rgb(255, 0, 144);
+    border-radius: 15px;
+    background: 
+    linear-gradient(black) padding-box,
+    conic-gradient(from var(--rotate), black, rgb(255, 0, 140), black) border-box;
+    animation: animateBg 2s;
+    animation-iteration-count: infinite;
+}
