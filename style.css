@@ -40,19 +40,36 @@ main{
     color: white;
     padding-inline: 10px;
     padding-bottom: 10px;
-    border: 6px solid rgba(0, 0, 0, 0);
-}
-
-.box img{
-    width: 100%;
-}
-
-.box:hover{
-    box-shadow: 0 0 60px rgb(255, 0, 144);
+    border: 0px solid rgba(0, 0, 0, 0);
+    box-shadow: 0 0 0px rgb(255, 0, 144);
     border-radius: 15px;
     background: 
     linear-gradient(black) padding-box,
     conic-gradient(from var(--rotate), black, rgb(255, 0, 140), black) border-box;
     animation: animateBg 2s;
     animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    animation-play-state: paused;
+    transition: all 0.3s linear;
+    text-shadow: 0 0 0px rgb(255, 0, 144);
+    color: white;
+
+}
+
+.box img{
+    width: 100%;
+    scale: 1;
+    transition: all 0.3s linear;
+}
+
+.box:hover{
+    animation-play-state: running;
+    border: 5px solid rgba(0, 0, 0, 0);
+    box-shadow: 0 0 60px rgb(255, 0, 144);
+    color: rgb(255, 0, 144);
+    text-shadow: 0 0 4px rgb(255, 0, 144);
+}
+
+.box:hover img{
+    scale: 1.3;
 }
